@@ -1,0 +1,16 @@
+{
+    "dev": {
+        "aws_region": "ap-south-1",
+        "django_settings": "feedback.settings",
+        "exclude": [
+            "boto3",
+            "dateutil",
+            "botocore",
+            "s3transfer",
+            "concurrent"
+        ],
+        "project_name": "feedback",
+        "runtime": "python3.11",
+        "s3_bucket": "feedback-zappa-mumbai-123"
+    }
+}
